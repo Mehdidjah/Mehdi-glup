@@ -1,0 +1,56 @@
+{
+	"name": "mehdiplugin",
+	"version": "1.0.0",
+	"description": "A modern, fast, and lightweight Gulp plugin for transforming JavaScript using the Traceur compiler. Rebuilt and improved by Mehdi.",
+	"license": "MIT",
+	"author": {
+		"name": "Mehdi",
+		"url": "https://github.com/mehdi"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/mehdi/mehdiplugin.git"
+	},
+	"bugs": {
+		"url": "https://github.com/mehdi/mehdiplugin/issues"
+	},
+	"homepage": "https://github.com/mehdi/mehdiplugin#readme",
+	"engines": {
+		"node": ">=18"
+	},
+	"scripts": {
+		"test": "mocha test/*.js",
+		"lint": "xo",
+		"prepare": "npm run lint"
+	},
+	"keywords": [
+		"gulpplugin",
+		"mehdiplugin",
+		"traceur",
+		"compiler",
+		"jsnext",
+		"transpiler",
+		"es6",
+		"es2015",
+		"build-tools",
+		"gulp",
+		"plugin",
+		"javascript"
+	],
+	"files": [
+		"index.js"
+	],
+	"type": "module",
+	"dependencies": {
+		"plugin-error": "^2.0.1",
+		"through2": "^4.0.2",
+		"traceur": "^0.0.111",
+		"vinyl-sourcemaps-apply": "^0.2.1"
+	},
+	"devDependencies": {
+		"gulp-sourcemaps": "^3.0.0",
+		"mocha": "10.8.2",
+		"vinyl": "^3.0.0",
+		"xo": "^0.56.0"
+	}
+}
